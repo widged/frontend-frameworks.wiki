@@ -1,0 +1,1 @@
+THIS WEEK => https://github.com/HackYourFutureBelgium/React/wiki/Pokedex

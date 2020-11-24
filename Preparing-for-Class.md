@@ -1,0 +1,3 @@
+There are two things you should do to prepare for class each week:
+1. Put together a list of questions to ask at the beginning of class.  These can be questions about the weekly project, the module exercises, or any cool thing you came across over the week.  There is a tab in your class's homework submission spreadsheet where you can add your questions, this will help your coaches to prepare for class and help you and your classmates support each other.
+1. Study the week's Learning Objectives, Readings, Lesson Plan, and Homeworks.  The best way to prepare for class is to know what's coming your way!
